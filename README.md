@@ -39,4 +39,4 @@ streamlit run app.py
 Educational example. It describes a historical dataset and is not advice.
 
 ## Author
-Deepika
+Dupakuntla Durga Sri Krishna Deepika
