@@ -10,10 +10,10 @@ An interactive, explainable machine learning web app that estimates a Titanic pa
 ![Prediction tab](Titanic_app_images/prediction.png)
 
 ### What-if analysis
-![What-if analysis](Titanic_app_images/whatifanalysis.png)
+![What-if analysis](Titanic_app_images/What if analysis.png)
 
 ### Model insights
-![Model insights](Titanic_app_images/modelinsights.png)
+![Model insights](Titanic_app_images/Model insights.png)
 
 ## What it does
 - Predicts survival probability and shows it on a gauge
