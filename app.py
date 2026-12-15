@@ -26,8 +26,8 @@ st.markdown(
     .chip {display: inline-block; background: #12293f; border: 1px solid rgba(255,255,255,0.12);
            color: #e8eef4; padding: 4px 14px; border-radius: 999px; font-size: 0.85rem; margin: 6px 8px 6px 0;}
     .verdict {padding: 14px 18px; border-radius: 12px; font-size: 1.02rem; margin: 6px 0 10px 0;}
-    .good {background: rgba(31,164,99,0.16); border-left: 5px solid #1fa463; color: #d9f5e6;}
-    .bad {background: rgba(214,69,69,0.16); border-left: 5px solid #d64545; color: #fbdcdc;}
+    .good {background: #0f3d2e; border-left: 5px solid #1fa463; color: #d9f5e6;}
+    .bad {background: #4a1a1f; border-left: 5px solid #d64545; color: #fbdcdc;}
     .step {background: #12293f; color: #e8eef4; padding: 10px 14px; border-radius: 10px; margin-bottom: 8px;
            border-left: 4px solid #f5a623; display: flex; align-items: center;}
     .step .n {background: #f5a623; color: #0b1d2e; font-weight: 700; border-radius: 50%; width: 24px; height: 24px;
@@ -100,7 +100,7 @@ with tab1:
             go.Indicator(
                 mode="gauge+number",
                 value=chance * 100,
-                number={"suffix": "%", "valueformat": ".1f", "font": {"size": 54}},
+                number={"suffix": "%", "valueformat": ".1f", "font": {"size": 54, "color": "#f5a623"}},
                 title={"text": "Estimated chance of survival"},
                 gauge={
                     "axis": {"range": [0, 100]},
@@ -141,7 +141,7 @@ with tab1:
                 text = f"{LABELS[name]} <b>{val:g}</b> is at most {thr:.1f}"
             else:
                 text = f"{LABELS[name]} <b>{val:g}</b> is above {thr:.1f}"
-            st.markdown(f'<div class="step"><span class="n">{steps}</span>{text}</div>', unsafe_allow_html=True)
+            st.markdown(f'<div class="step"><span class="n">{steps}</span><span>{text}</span></div>', unsafe_allow_html=True)
         leaf = model.apply(row)[0]
         counts = tree.value[leaf][0]
         st.info(
