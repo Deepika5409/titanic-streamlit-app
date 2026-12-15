@@ -4,6 +4,17 @@ An interactive, explainable machine learning web app that estimates a Titanic pa
 
 **Live app:** https://ddskd-titanic-survival-ai.streamlit.app
 
+## Screenshots
+
+### Prediction with decision path
+![Prediction tab](Titanic_app_images/prediction.png)
+
+### What-if analysis
+![What-if analysis](Titanic_app_images/whatifanalysis.png)
+
+### Model insights
+![Model insights](Titanic_app_images/modelinsights.png)
+
 ## What it does
 - Predicts survival probability and shows it on a gauge
 - Explains the decision: the exact rules the passenger followed through the decision tree
